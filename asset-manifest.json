@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ShantanuAss/static/css/main.974a3edd.css",
+    "main.js": "/ShantanuAss/static/js/main.8dec2dcf.js",
+    "static/js/453.670e15c7.chunk.js": "/ShantanuAss/static/js/453.670e15c7.chunk.js",
+    "index.html": "/ShantanuAss/index.html",
+    "main.974a3edd.css.map": "/ShantanuAss/static/css/main.974a3edd.css.map",
+    "main.8dec2dcf.js.map": "/ShantanuAss/static/js/main.8dec2dcf.js.map",
+    "453.670e15c7.chunk.js.map": "/ShantanuAss/static/js/453.670e15c7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.974a3edd.css",
+    "static/js/main.8dec2dcf.js"
+  ]
+}
